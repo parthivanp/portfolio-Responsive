@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio | Parthivan P</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="icon.png" />
+  </head>
+  <body>
+    <header id="home">
+      <nav class="navbar">
+        <div class="logo">My Portfolio<span>.</span></div>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+
+        <label
+          for="nav-toggle"
+          class="hamburger"
+          aria-label="Toggle navigation"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </label>
+
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link btn-nav">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero">
+        <div class="hero-text">
+          <span class="hero-tag">Frontend Web Developer</span>
+          <h1 class="hero-title">Hi, I’m <span>Parthivan P</span></h1>
+          <p class="hero-subtitle">
+            I build clean, responsive, and user-friendly web interfaces using
+            HTML, CSS, JavaScript, and modern tools.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary-btn">View Projects</a>
+            <a href="#contact" class="btn ghost-btn">Hire Me</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="profile.jpg" alt="Profile Photo" class="profile-img-lg" />
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="underline"></div>
+
+        <div class="about-content">
+          <img src="profile.jpg" alt="Profile Photo" class="profile-img" />
+          <p>
+            Hii, I’m <strong>Parthivan</strong>, a motivated Front-End Developer
+            with strong skills in HTML, CSS, JavaScript, and Bootstrap. I enjoy
+            creating clean, responsive, and user-friendly web interfaces and
+            turning UI/UX designs into functional websites. I’m always learning
+            new tools and frameworks to improve my work, and I aim to contribute
+            to real-world projects, collaborate with a team, and grow
+            professionally in web development.
+          </p>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="underline"></div>
+
+        <div class="projects-grid">
+          <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>
+              Designed and coded a responsive personal portfolio with HTML5,
+              CSS3, and JavaScript to showcase my skills and work.
+            </p>
+            <a href="#" target="_blank" class="project-link">View Project</a>
+          </div>
+
+          <div class="project-card">
+            <h3>Weather App</h3>
+            <p>
+              Developed a weather dashboard using the OpenWeather API that shows
+              current weather for any city with a clean UI.
+            </p>
+            <a href="#" target="_blank" class="project-link">View Project</a>
+          </div>
+
+          <div class="project-card">
+            <h3>Task Manager</h3>
+            <p>
+              Simple task tracking app with add, delete, and edit functionality,
+              built using vanilla JavaScript and local storage.
+            </p>
+            <a href="#" target="_blank" class="project-link">View Project</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="underline"></div>
+
+        <ul class="skills-list">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>Bootstrap</li>
+          <li>Git &amp; GitHub</li>
+          <li>Responsive Web Design</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="underline"></div>
+
+        <p class="reach-me">
+          Reach me at
+          <a href="mailto:pparthivan0506@gmail.com">pparthivan0506@gmail.com</a>
+          or send a message using the form below.
+        </p>
+
+        <form
+          action="#"
+          method="post"
+          enctype="text/plain"
+          class="contact-form"
+        >
+          <div class="form-group">
+            <label for="name">Name<span class="required">*</span></label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your full name"
+              required
+              minlength="3"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email<span class="required">*</span></label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter yourname@gmail.com"
+              required
+              minlength="5"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject<span class="required">*</span></label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              placeholder="Subject of your message"
+              required
+              minlength="5"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message<span class="required">*</span></label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Write your message here"
+              required
+              minlength="10"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn primary-btn btn-send">
+            Send Message
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 My Portfolio | Built by Parthivan P</p>
+    </footer>
+  </body>
+</html>
